@@ -6,8 +6,8 @@
 |---|---|
 | **Case ID** | NGL-2027-001 |
 | **Case title** | Suspected exfiltration of customer data by departing employee |
-| **Prepared by** | [Your Name], Investigation Project Manager |
-| **Date prepared** | [YYYY-MM-DD] |
+| **Prepared by** | Brittnie Amanda, Investigation Project Manager |
+| **Date prepared** | 2026-28-12 |
 | **Version** | 1.0 (Draft) |
 | **Classification** | Confidential: Legal Hold / Attorney-Client Privileged (simulated) |
 | **Status** | Planning |
@@ -18,13 +18,13 @@
 
 Northgate Logistics is a fictional mid-sized freight and warehousing company with roughly 180 employees. It stores customer shipping manifests, pricing contracts, and contact lists in a CRM and on shared network drives.
 
-On [date], the IT Security team received an automated alert from a data loss prevention (DLP) tool showing an unusually large file transfer from a sales employee's workstation. The employee, **"Jordan Reyes"** (fictional), a Senior Account Manager, had submitted a resignation notice nine days earlier and is reported to be joining a direct competitor.
+On December 26 during the holidays, the IT Security team received an automated alert from a data loss prevention (DLP) tool showing an unusually large file transfer from a sales employee's workstation. The employee, Andrew Reyes (fictional), a Senior Account Manager, had submitted a resignation notice nine days earlier and is reported to be joining a direct competitor.
 
 Northgate's General Counsel has authorized a formal internal investigation.
 
 ## 2. Allegation
 
-It is alleged that Jordan Reyes copied confidential customer data and pricing information from company systems to removable media or personal cloud storage in the weeks before resignation, in possible violation of the employee's confidentiality agreement and company acceptable use policy.
+It is alleged that Andrew Reyes copied confidential customer data and pricing information from company systems to removable media or personal cloud storage in the weeks before resignation, in possible violation of the employee's confidentiality agreement and company acceptable use policy.
 
 **Important:** This is an allegation, not a finding. The investigation is intended to establish facts objectively. It is not intended to prove guilt.
 
@@ -147,7 +147,7 @@ Any change to scope, timeline, or deliverables requires:
 
 | Version | Date | Change | Approved by |
 |---|---|---|---|
-| 1.0 | [date] | Initial draft | n/a |
+| 1.0 | 2026-28-12 | Initial draft | n/a |
 
 ## 13. Project Risks
 
@@ -183,7 +183,7 @@ Any change to scope, timeline, or deliverables requires:
 |---|---|---|---|
 | Executive Sponsor | Dana Whitfield | _(simulated)_ | |
 | Legal Counsel | Priya Nair | _(simulated)_ | |
-| Investigation PM | [Your Name] | _(simulated)_ | |
+| Investigation PM | Brittnie Amanda | _(simulated)_ | |
 
 ---
 
