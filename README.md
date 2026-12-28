@@ -3,17 +3,17 @@
 
 A project-managed digital forensics investigation of a fictional insider data theft case, built to demonstrate evidence handling, investigation planning, and clear reporting to both legal and executive audiences.
 
-> **Disclaimer:** This is an educational portfolio project. All people, companies, and events are fictional. Analysis uses publicly available sample disk images. It is not legal advice and is not a template for real investigations.
+> **Disclaimer:** This is an educational portfolio project. All people, companies, and events are fictional. Analysis uses publicly available sample disk images. It is not legal advice and is not a template for real investigations. This is an educational portfolio project. 
 
 ---
 
 ## Project Overview
 
-**Scenario:** Northgate Logistics, a fictional freight company, receives a data loss prevention alert showing a large file transfer from a departing sales employee's laptop. The General Counsel authorizes an investigation into whether confidential customer data was exfiltrated.
+**The Scenario:** Northgate Logistics, a fictional freight company, receives a data loss prevention alert showing a large file transfer from a departing sales employee's laptop. The General Counsel authorizes an investigation into whether confidential customer data was exfiltrated.
 
 **My role:** Investigation Project Manager and examiner, responsible for planning, evidence handling, analysis, and reporting.
 
-**Goal:** Run the investigation the way a professional team would: scoped by a charter, documented with chain of custody, analyzed with standard tools, and reported in two formats for two audiences.
+**My Goal:** Run the investigation the way a professional team would: scoped by a charter, documented with chain of custody, analyzed with standard tools, and reported in two formats for two audiences.
 
 ## Investigation Questions
 
@@ -64,7 +64,7 @@ forensic-case/
 
 | # | Deliverable | Status |
 |---|---|---|
-| 01 | Case charter | ✅ Complete |
+| 01 | Case charter | ✅ Complete | 12/28/26
 | 02 | Evidence log | ⬜ Not started |
 | 03 | Chain-of-custody template | ⬜ Not started |
 | 04 | Analysis notes | ⬜ Not started |
@@ -120,6 +120,6 @@ This case pairs with **[Cybercrime Incident Response and Law Enforcement Coordin
 
 ## About
 
-Created by **[Your Name]** | [LinkedIn](#) | [Email](#)
+Created by **Brittnie Amanda** | bgtechbee92@gmail.com 
 
 *Feedback and suggestions are welcome via GitHub issues.*
